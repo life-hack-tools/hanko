@@ -350,7 +350,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 4,
   },
   solidOuterRing: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     borderWidth: 1.45,
   },
   solidInsetRing: {
@@ -406,7 +406,7 @@ const styles = StyleSheet.create({
     marginTop: -0.8,
   },
   brokenRing: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     overflow: 'hidden',
   },
   ringSegment: {
